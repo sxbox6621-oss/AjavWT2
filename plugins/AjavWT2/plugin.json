@@ -1,0 +1,7 @@
+{
+  "name": "AjavWT2", "manufacturer": "Ajav", "version": "1.0.0",
+  "format": "vst2", "kind": "instrument", "uid": "AWT2",
+  "numInputs": 0, "numOutputs": 2, "category": "Synth",
+  "file32": "VST/ajavwt2-arm32.so", "file64": "VST/ajavwt2-arm64.so",
+  "description": "Original three-oscillator morphing wavetable synthesizer for MPC Live III, with trap-focused factory library."
+}

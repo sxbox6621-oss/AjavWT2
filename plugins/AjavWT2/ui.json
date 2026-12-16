@@ -1,0 +1,3083 @@
+{
+  "kit": {
+    "theme": "cyan",
+    "accent": "ff54d5e4"
+  },
+  "style": {
+    "background": "ff141f28",
+    "accent": "ff54d5e4",
+    "text": "ffedf8f9",
+    "muted": "ffb9cdd7"
+  },
+  "qlinkGroups": "columns",
+  "knobImage": "precision_dial.png",
+  "knobFrames": 127,
+  "pages": [
+    {
+      "name": "MAIN",
+      "background": "page_main.png",
+      "controls": [
+        {
+          "param": "A Position",
+          "widget": "knob"
+        },
+        {
+          "param": "B Position",
+          "widget": "knob"
+        },
+        {
+          "param": "C Position",
+          "widget": "knob"
+        },
+        {
+          "param": "Cutoff",
+          "widget": "knob"
+        },
+        "empty",
+        "empty",
+        "empty",
+        {
+          "param": "Tone",
+          "widget": "knob"
+        },
+        "empty",
+        "empty",
+        "empty",
+        {
+          "param": "Motion",
+          "widget": "knob"
+        },
+        {
+          "param": "A Wave",
+          "widget": "knob",
+          "overlay": "menu"
+        },
+        {
+          "param": "B Wave",
+          "widget": "knob",
+          "overlay": "menu"
+        },
+        {
+          "param": "C Wave",
+          "widget": "knob",
+          "overlay": "menu"
+        },
+        {
+          "param": "Master",
+          "widget": "fader"
+        }
+      ],
+      "art": [
+        {
+          "image": "wt_00.png",
+          "x": 23,
+          "y": 196,
+          "w": 278,
+          "h": 258,
+          "frames": 8,
+          "param": "A Scan",
+          "visibleWhen": {
+            "param": "A Wave",
+            "choice": "Pure Motion"
+          }
+        },
+        {
+          "image": "wt_01.png",
+          "x": 23,
+          "y": 196,
+          "w": 278,
+          "h": 258,
+          "frames": 8,
+          "param": "A Scan",
+          "visibleWhen": {
+            "param": "A Wave",
+            "choice": "Warm Saw"
+          }
+        },
+        {
+          "image": "wt_02.png",
+          "x": 23,
+          "y": 196,
+          "w": 278,
+          "h": 258,
+          "frames": 8,
+          "param": "A Scan",
+          "visibleWhen": {
+            "param": "A Wave",
+            "choice": "Pulse Shift"
+          }
+        },
+        {
+          "image": "wt_03.png",
+          "x": 23,
+          "y": 196,
+          "w": 278,
+          "h": 258,
+          "frames": 8,
+          "param": "A Scan",
+          "visibleWhen": {
+            "param": "A Wave",
+            "choice": "Glass Reed"
+          }
+        },
+        {
+          "image": "wt_04.png",
+          "x": 23,
+          "y": 196,
+          "w": 278,
+          "h": 258,
+          "frames": 8,
+          "param": "A Scan",
+          "visibleWhen": {
+            "param": "A Wave",
+            "choice": "Hollow Tri"
+          }
+        },
+        {
+          "image": "wt_05.png",
+          "x": 23,
+          "y": 196,
+          "w": 278,
+          "h": 258,
+          "frames": 8,
+          "param": "A Scan",
+          "visibleWhen": {
+            "param": "A Wave",
+            "choice": "Velvet FM"
+          }
+        },
+        {
+          "image": "wt_06.png",
+          "x": 23,
+          "y": 196,
+          "w": 278,
+          "h": 258,
+          "frames": 8,
+          "param": "A Scan",
+          "visibleWhen": {
+            "param": "A Wave",
+            "choice": "Metal Bell"
+          }
+        },
+        {
+          "image": "wt_07.png",
+          "x": 23,
+          "y": 196,
+          "w": 278,
+          "h": 258,
+          "frames": 8,
+          "param": "A Scan",
+          "visibleWhen": {
+            "param": "A Wave",
+            "choice": "Bright Brass"
+          }
+        },
+        {
+          "image": "wt_08.png",
+          "x": 23,
+          "y": 196,
+          "w": 278,
+          "h": 258,
+          "frames": 8,
+          "param": "A Scan",
+          "visibleWhen": {
+            "param": "A Wave",
+            "choice": "Air Keys"
+          }
+        },
+        {
+          "image": "wt_09.png",
+          "x": 23,
+          "y": 196,
+          "w": 278,
+          "h": 258,
+          "frames": 8,
+          "param": "A Scan",
+          "visibleWhen": {
+            "param": "A Wave",
+            "choice": "Hammer EP"
+          }
+        },
+        {
+          "image": "wt_10.png",
+          "x": 23,
+          "y": 196,
+          "w": 278,
+          "h": 258,
+          "frames": 8,
+          "param": "A Scan",
+          "visibleWhen": {
+            "param": "A Wave",
+            "choice": "Marimba"
+          }
+        },
+        {
+          "image": "wt_11.png",
+          "x": 23,
+          "y": 196,
+          "w": 278,
+          "h": 258,
+          "frames": 8,
+          "param": "A Scan",
+          "visibleWhen": {
+            "param": "A Wave",
+            "choice": "Soft Organ"
+          }
+        },
+        {
+          "image": "wt_12.png",
+          "x": 23,
+          "y": 196,
+          "w": 278,
+          "h": 258,
+          "frames": 8,
+          "param": "A Scan",
+          "visibleWhen": {
+            "param": "A Wave",
+            "choice": "String Bow"
+          }
+        },
+        {
+          "image": "wt_13.png",
+          "x": 23,
+          "y": 196,
+          "w": 278,
+          "h": 258,
+          "frames": 8,
+          "param": "A Scan",
+          "visibleWhen": {
+            "param": "A Wave",
+            "choice": "Choir Aah"
+          }
+        },
+        {
+          "image": "wt_14.png",
+          "x": 23,
+          "y": 196,
+          "w": 278,
+          "h": 258,
+          "frames": 8,
+          "param": "A Scan",
+          "visibleWhen": {
+            "param": "A Wave",
+            "choice": "Formant Vowel"
+          }
+        },
+        {
+          "image": "wt_15.png",
+          "x": 23,
+          "y": 196,
+          "w": 278,
+          "h": 258,
+          "frames": 8,
+          "param": "A Scan",
+          "visibleWhen": {
+            "param": "A Wave",
+            "choice": "Flute Air"
+          }
+        },
+        {
+          "image": "wt_16.png",
+          "x": 23,
+          "y": 196,
+          "w": 278,
+          "h": 258,
+          "frames": 8,
+          "param": "A Scan",
+          "visibleWhen": {
+            "param": "A Wave",
+            "choice": "Harp Wire"
+          }
+        },
+        {
+          "image": "wt_17.png",
+          "x": 23,
+          "y": 196,
+          "w": 278,
+          "h": 258,
+          "frames": 8,
+          "param": "A Scan",
+          "visibleWhen": {
+            "param": "A Wave",
+            "choice": "Resonant Pluck"
+          }
+        },
+        {
+          "image": "wt_18.png",
+          "x": 23,
+          "y": 196,
+          "w": 278,
+          "h": 258,
+          "frames": 8,
+          "param": "A Scan",
+          "visibleWhen": {
+            "param": "A Wave",
+            "choice": "Dark Grit"
+          }
+        },
+        {
+          "image": "wt_19.png",
+          "x": 23,
+          "y": 196,
+          "w": 278,
+          "h": 258,
+          "frames": 8,
+          "param": "A Scan",
+          "visibleWhen": {
+            "param": "A Wave",
+            "choice": "Acid Fold"
+          }
+        },
+        {
+          "image": "wt_20.png",
+          "x": 23,
+          "y": 196,
+          "w": 278,
+          "h": 258,
+          "frames": 8,
+          "param": "A Scan",
+          "visibleWhen": {
+            "param": "A Wave",
+            "choice": "Silk Pad"
+          }
+        },
+        {
+          "image": "wt_21.png",
+          "x": 23,
+          "y": 196,
+          "w": 278,
+          "h": 258,
+          "frames": 8,
+          "param": "A Scan",
+          "visibleWhen": {
+            "param": "A Wave",
+            "choice": "Digital Glass"
+          }
+        },
+        {
+          "image": "wt_22.png",
+          "x": 23,
+          "y": 196,
+          "w": 278,
+          "h": 258,
+          "frames": 8,
+          "param": "A Scan",
+          "visibleWhen": {
+            "param": "A Wave",
+            "choice": "Vapor"
+          }
+        },
+        {
+          "image": "wt_23.png",
+          "x": 23,
+          "y": 196,
+          "w": 278,
+          "h": 258,
+          "frames": 8,
+          "param": "A Scan",
+          "visibleWhen": {
+            "param": "A Wave",
+            "choice": "Harmonic Fifth"
+          }
+        },
+        {
+          "image": "wt_24.png",
+          "x": 23,
+          "y": 196,
+          "w": 278,
+          "h": 258,
+          "frames": 8,
+          "param": "A Scan",
+          "visibleWhen": {
+            "param": "A Wave",
+            "choice": "Octave Split"
+          }
+        },
+        {
+          "image": "wt_25.png",
+          "x": 23,
+          "y": 196,
+          "w": 278,
+          "h": 258,
+          "frames": 8,
+          "param": "A Scan",
+          "visibleWhen": {
+            "param": "A Wave",
+            "choice": "Brass Stack"
+          }
+        },
+        {
+          "image": "wt_26.png",
+          "x": 23,
+          "y": 196,
+          "w": 278,
+          "h": 258,
+          "frames": 8,
+          "param": "A Scan",
+          "visibleWhen": {
+            "param": "A Wave",
+            "choice": "Reese"
+          }
+        },
+        {
+          "image": "wt_27.png",
+          "x": 23,
+          "y": 196,
+          "w": 278,
+          "h": 258,
+          "frames": 8,
+          "param": "A Scan",
+          "visibleWhen": {
+            "param": "A Wave",
+            "choice": "Rubber Bass"
+          }
+        },
+        {
+          "image": "wt_28.png",
+          "x": 23,
+          "y": 196,
+          "w": 278,
+          "h": 258,
+          "frames": 8,
+          "param": "A Scan",
+          "visibleWhen": {
+            "param": "A Wave",
+            "choice": "808 Core"
+          }
+        },
+        {
+          "image": "wt_29.png",
+          "x": 23,
+          "y": 196,
+          "w": 278,
+          "h": 258,
+          "frames": 8,
+          "param": "A Scan",
+          "visibleWhen": {
+            "param": "A Wave",
+            "choice": "Broken Pulse"
+          }
+        },
+        {
+          "image": "wt_30.png",
+          "x": 23,
+          "y": 196,
+          "w": 278,
+          "h": 258,
+          "frames": 8,
+          "param": "A Scan",
+          "visibleWhen": {
+            "param": "A Wave",
+            "choice": "Icy Chime"
+          }
+        },
+        {
+          "image": "wt_31.png",
+          "x": 23,
+          "y": 196,
+          "w": 278,
+          "h": 258,
+          "frames": 8,
+          "param": "A Scan",
+          "visibleWhen": {
+            "param": "A Wave",
+            "choice": "Crystal Sweep"
+          }
+        },
+        {
+          "image": "wt_00.png",
+          "x": 343,
+          "y": 196,
+          "w": 278,
+          "h": 258,
+          "frames": 8,
+          "param": "B Scan",
+          "visibleWhen": {
+            "param": "B Wave",
+            "choice": "Pure Motion"
+          }
+        },
+        {
+          "image": "wt_01.png",
+          "x": 343,
+          "y": 196,
+          "w": 278,
+          "h": 258,
+          "frames": 8,
+          "param": "B Scan",
+          "visibleWhen": {
+            "param": "B Wave",
+            "choice": "Warm Saw"
+          }
+        },
+        {
+          "image": "wt_02.png",
+          "x": 343,
+          "y": 196,
+          "w": 278,
+          "h": 258,
+          "frames": 8,
+          "param": "B Scan",
+          "visibleWhen": {
+            "param": "B Wave",
+            "choice": "Pulse Shift"
+          }
+        },
+        {
+          "image": "wt_03.png",
+          "x": 343,
+          "y": 196,
+          "w": 278,
+          "h": 258,
+          "frames": 8,
+          "param": "B Scan",
+          "visibleWhen": {
+            "param": "B Wave",
+            "choice": "Glass Reed"
+          }
+        },
+        {
+          "image": "wt_04.png",
+          "x": 343,
+          "y": 196,
+          "w": 278,
+          "h": 258,
+          "frames": 8,
+          "param": "B Scan",
+          "visibleWhen": {
+            "param": "B Wave",
+            "choice": "Hollow Tri"
+          }
+        },
+        {
+          "image": "wt_05.png",
+          "x": 343,
+          "y": 196,
+          "w": 278,
+          "h": 258,
+          "frames": 8,
+          "param": "B Scan",
+          "visibleWhen": {
+            "param": "B Wave",
+            "choice": "Velvet FM"
+          }
+        },
+        {
+          "image": "wt_06.png",
+          "x": 343,
+          "y": 196,
+          "w": 278,
+          "h": 258,
+          "frames": 8,
+          "param": "B Scan",
+          "visibleWhen": {
+            "param": "B Wave",
+            "choice": "Metal Bell"
+          }
+        },
+        {
+          "image": "wt_07.png",
+          "x": 343,
+          "y": 196,
+          "w": 278,
+          "h": 258,
+          "frames": 8,
+          "param": "B Scan",
+          "visibleWhen": {
+            "param": "B Wave",
+            "choice": "Bright Brass"
+          }
+        },
+        {
+          "image": "wt_08.png",
+          "x": 343,
+          "y": 196,
+          "w": 278,
+          "h": 258,
+          "frames": 8,
+          "param": "B Scan",
+          "visibleWhen": {
+            "param": "B Wave",
+            "choice": "Air Keys"
+          }
+        },
+        {
+          "image": "wt_09.png",
+          "x": 343,
+          "y": 196,
+          "w": 278,
+          "h": 258,
+          "frames": 8,
+          "param": "B Scan",
+          "visibleWhen": {
+            "param": "B Wave",
+            "choice": "Hammer EP"
+          }
+        },
+        {
+          "image": "wt_10.png",
+          "x": 343,
+          "y": 196,
+          "w": 278,
+          "h": 258,
+          "frames": 8,
+          "param": "B Scan",
+          "visibleWhen": {
+            "param": "B Wave",
+            "choice": "Marimba"
+          }
+        },
+        {
+          "image": "wt_11.png",
+          "x": 343,
+          "y": 196,
+          "w": 278,
+          "h": 258,
+          "frames": 8,
+          "param": "B Scan",
+          "visibleWhen": {
+            "param": "B Wave",
+            "choice": "Soft Organ"
+          }
+        },
+        {
+          "image": "wt_12.png",
+          "x": 343,
+          "y": 196,
+          "w": 278,
+          "h": 258,
+          "frames": 8,
+          "param": "B Scan",
+          "visibleWhen": {
+            "param": "B Wave",
+            "choice": "String Bow"
+          }
+        },
+        {
+          "image": "wt_13.png",
+          "x": 343,
+          "y": 196,
+          "w": 278,
+          "h": 258,
+          "frames": 8,
+          "param": "B Scan",
+          "visibleWhen": {
+            "param": "B Wave",
+            "choice": "Choir Aah"
+          }
+        },
+        {
+          "image": "wt_14.png",
+          "x": 343,
+          "y": 196,
+          "w": 278,
+          "h": 258,
+          "frames": 8,
+          "param": "B Scan",
+          "visibleWhen": {
+            "param": "B Wave",
+            "choice": "Formant Vowel"
+          }
+        },
+        {
+          "image": "wt_15.png",
+          "x": 343,
+          "y": 196,
+          "w": 278,
+          "h": 258,
+          "frames": 8,
+          "param": "B Scan",
+          "visibleWhen": {
+            "param": "B Wave",
+            "choice": "Flute Air"
+          }
+        },
+        {
+          "image": "wt_16.png",
+          "x": 343,
+          "y": 196,
+          "w": 278,
+          "h": 258,
+          "frames": 8,
+          "param": "B Scan",
+          "visibleWhen": {
+            "param": "B Wave",
+            "choice": "Harp Wire"
+          }
+        },
+        {
+          "image": "wt_17.png",
+          "x": 343,
+          "y": 196,
+          "w": 278,
+          "h": 258,
+          "frames": 8,
+          "param": "B Scan",
+          "visibleWhen": {
+            "param": "B Wave",
+            "choice": "Resonant Pluck"
+          }
+        },
+        {
+          "image": "wt_18.png",
+          "x": 343,
+          "y": 196,
+          "w": 278,
+          "h": 258,
+          "frames": 8,
+          "param": "B Scan",
+          "visibleWhen": {
+            "param": "B Wave",
+            "choice": "Dark Grit"
+          }
+        },
+        {
+          "image": "wt_19.png",
+          "x": 343,
+          "y": 196,
+          "w": 278,
+          "h": 258,
+          "frames": 8,
+          "param": "B Scan",
+          "visibleWhen": {
+            "param": "B Wave",
+            "choice": "Acid Fold"
+          }
+        },
+        {
+          "image": "wt_20.png",
+          "x": 343,
+          "y": 196,
+          "w": 278,
+          "h": 258,
+          "frames": 8,
+          "param": "B Scan",
+          "visibleWhen": {
+            "param": "B Wave",
+            "choice": "Silk Pad"
+          }
+        },
+        {
+          "image": "wt_21.png",
+          "x": 343,
+          "y": 196,
+          "w": 278,
+          "h": 258,
+          "frames": 8,
+          "param": "B Scan",
+          "visibleWhen": {
+            "param": "B Wave",
+            "choice": "Digital Glass"
+          }
+        },
+        {
+          "image": "wt_22.png",
+          "x": 343,
+          "y": 196,
+          "w": 278,
+          "h": 258,
+          "frames": 8,
+          "param": "B Scan",
+          "visibleWhen": {
+            "param": "B Wave",
+            "choice": "Vapor"
+          }
+        },
+        {
+          "image": "wt_23.png",
+          "x": 343,
+          "y": 196,
+          "w": 278,
+          "h": 258,
+          "frames": 8,
+          "param": "B Scan",
+          "visibleWhen": {
+            "param": "B Wave",
+            "choice": "Harmonic Fifth"
+          }
+        },
+        {
+          "image": "wt_24.png",
+          "x": 343,
+          "y": 196,
+          "w": 278,
+          "h": 258,
+          "frames": 8,
+          "param": "B Scan",
+          "visibleWhen": {
+            "param": "B Wave",
+            "choice": "Octave Split"
+          }
+        },
+        {
+          "image": "wt_25.png",
+          "x": 343,
+          "y": 196,
+          "w": 278,
+          "h": 258,
+          "frames": 8,
+          "param": "B Scan",
+          "visibleWhen": {
+            "param": "B Wave",
+            "choice": "Brass Stack"
+          }
+        },
+        {
+          "image": "wt_26.png",
+          "x": 343,
+          "y": 196,
+          "w": 278,
+          "h": 258,
+          "frames": 8,
+          "param": "B Scan",
+          "visibleWhen": {
+            "param": "B Wave",
+            "choice": "Reese"
+          }
+        },
+        {
+          "image": "wt_27.png",
+          "x": 343,
+          "y": 196,
+          "w": 278,
+          "h": 258,
+          "frames": 8,
+          "param": "B Scan",
+          "visibleWhen": {
+            "param": "B Wave",
+            "choice": "Rubber Bass"
+          }
+        },
+        {
+          "image": "wt_28.png",
+          "x": 343,
+          "y": 196,
+          "w": 278,
+          "h": 258,
+          "frames": 8,
+          "param": "B Scan",
+          "visibleWhen": {
+            "param": "B Wave",
+            "choice": "808 Core"
+          }
+        },
+        {
+          "image": "wt_29.png",
+          "x": 343,
+          "y": 196,
+          "w": 278,
+          "h": 258,
+          "frames": 8,
+          "param": "B Scan",
+          "visibleWhen": {
+            "param": "B Wave",
+            "choice": "Broken Pulse"
+          }
+        },
+        {
+          "image": "wt_30.png",
+          "x": 343,
+          "y": 196,
+          "w": 278,
+          "h": 258,
+          "frames": 8,
+          "param": "B Scan",
+          "visibleWhen": {
+            "param": "B Wave",
+            "choice": "Icy Chime"
+          }
+        },
+        {
+          "image": "wt_31.png",
+          "x": 343,
+          "y": 196,
+          "w": 278,
+          "h": 258,
+          "frames": 8,
+          "param": "B Scan",
+          "visibleWhen": {
+            "param": "B Wave",
+            "choice": "Crystal Sweep"
+          }
+        },
+        {
+          "image": "wt_00.png",
+          "x": 663,
+          "y": 196,
+          "w": 278,
+          "h": 258,
+          "frames": 8,
+          "param": "C Scan",
+          "visibleWhen": {
+            "param": "C Wave",
+            "choice": "Pure Motion"
+          }
+        },
+        {
+          "image": "wt_01.png",
+          "x": 663,
+          "y": 196,
+          "w": 278,
+          "h": 258,
+          "frames": 8,
+          "param": "C Scan",
+          "visibleWhen": {
+            "param": "C Wave",
+            "choice": "Warm Saw"
+          }
+        },
+        {
+          "image": "wt_02.png",
+          "x": 663,
+          "y": 196,
+          "w": 278,
+          "h": 258,
+          "frames": 8,
+          "param": "C Scan",
+          "visibleWhen": {
+            "param": "C Wave",
+            "choice": "Pulse Shift"
+          }
+        },
+        {
+          "image": "wt_03.png",
+          "x": 663,
+          "y": 196,
+          "w": 278,
+          "h": 258,
+          "frames": 8,
+          "param": "C Scan",
+          "visibleWhen": {
+            "param": "C Wave",
+            "choice": "Glass Reed"
+          }
+        },
+        {
+          "image": "wt_04.png",
+          "x": 663,
+          "y": 196,
+          "w": 278,
+          "h": 258,
+          "frames": 8,
+          "param": "C Scan",
+          "visibleWhen": {
+            "param": "C Wave",
+            "choice": "Hollow Tri"
+          }
+        },
+        {
+          "image": "wt_05.png",
+          "x": 663,
+          "y": 196,
+          "w": 278,
+          "h": 258,
+          "frames": 8,
+          "param": "C Scan",
+          "visibleWhen": {
+            "param": "C Wave",
+            "choice": "Velvet FM"
+          }
+        },
+        {
+          "image": "wt_06.png",
+          "x": 663,
+          "y": 196,
+          "w": 278,
+          "h": 258,
+          "frames": 8,
+          "param": "C Scan",
+          "visibleWhen": {
+            "param": "C Wave",
+            "choice": "Metal Bell"
+          }
+        },
+        {
+          "image": "wt_07.png",
+          "x": 663,
+          "y": 196,
+          "w": 278,
+          "h": 258,
+          "frames": 8,
+          "param": "C Scan",
+          "visibleWhen": {
+            "param": "C Wave",
+            "choice": "Bright Brass"
+          }
+        },
+        {
+          "image": "wt_08.png",
+          "x": 663,
+          "y": 196,
+          "w": 278,
+          "h": 258,
+          "frames": 8,
+          "param": "C Scan",
+          "visibleWhen": {
+            "param": "C Wave",
+            "choice": "Air Keys"
+          }
+        },
+        {
+          "image": "wt_09.png",
+          "x": 663,
+          "y": 196,
+          "w": 278,
+          "h": 258,
+          "frames": 8,
+          "param": "C Scan",
+          "visibleWhen": {
+            "param": "C Wave",
+            "choice": "Hammer EP"
+          }
+        },
+        {
+          "image": "wt_10.png",
+          "x": 663,
+          "y": 196,
+          "w": 278,
+          "h": 258,
+          "frames": 8,
+          "param": "C Scan",
+          "visibleWhen": {
+            "param": "C Wave",
+            "choice": "Marimba"
+          }
+        },
+        {
+          "image": "wt_11.png",
+          "x": 663,
+          "y": 196,
+          "w": 278,
+          "h": 258,
+          "frames": 8,
+          "param": "C Scan",
+          "visibleWhen": {
+            "param": "C Wave",
+            "choice": "Soft Organ"
+          }
+        },
+        {
+          "image": "wt_12.png",
+          "x": 663,
+          "y": 196,
+          "w": 278,
+          "h": 258,
+          "frames": 8,
+          "param": "C Scan",
+          "visibleWhen": {
+            "param": "C Wave",
+            "choice": "String Bow"
+          }
+        },
+        {
+          "image": "wt_13.png",
+          "x": 663,
+          "y": 196,
+          "w": 278,
+          "h": 258,
+          "frames": 8,
+          "param": "C Scan",
+          "visibleWhen": {
+            "param": "C Wave",
+            "choice": "Choir Aah"
+          }
+        },
+        {
+          "image": "wt_14.png",
+          "x": 663,
+          "y": 196,
+          "w": 278,
+          "h": 258,
+          "frames": 8,
+          "param": "C Scan",
+          "visibleWhen": {
+            "param": "C Wave",
+            "choice": "Formant Vowel"
+          }
+        },
+        {
+          "image": "wt_15.png",
+          "x": 663,
+          "y": 196,
+          "w": 278,
+          "h": 258,
+          "frames": 8,
+          "param": "C Scan",
+          "visibleWhen": {
+            "param": "C Wave",
+            "choice": "Flute Air"
+          }
+        },
+        {
+          "image": "wt_16.png",
+          "x": 663,
+          "y": 196,
+          "w": 278,
+          "h": 258,
+          "frames": 8,
+          "param": "C Scan",
+          "visibleWhen": {
+            "param": "C Wave",
+            "choice": "Harp Wire"
+          }
+        },
+        {
+          "image": "wt_17.png",
+          "x": 663,
+          "y": 196,
+          "w": 278,
+          "h": 258,
+          "frames": 8,
+          "param": "C Scan",
+          "visibleWhen": {
+            "param": "C Wave",
+            "choice": "Resonant Pluck"
+          }
+        },
+        {
+          "image": "wt_18.png",
+          "x": 663,
+          "y": 196,
+          "w": 278,
+          "h": 258,
+          "frames": 8,
+          "param": "C Scan",
+          "visibleWhen": {
+            "param": "C Wave",
+            "choice": "Dark Grit"
+          }
+        },
+        {
+          "image": "wt_19.png",
+          "x": 663,
+          "y": 196,
+          "w": 278,
+          "h": 258,
+          "frames": 8,
+          "param": "C Scan",
+          "visibleWhen": {
+            "param": "C Wave",
+            "choice": "Acid Fold"
+          }
+        },
+        {
+          "image": "wt_20.png",
+          "x": 663,
+          "y": 196,
+          "w": 278,
+          "h": 258,
+          "frames": 8,
+          "param": "C Scan",
+          "visibleWhen": {
+            "param": "C Wave",
+            "choice": "Silk Pad"
+          }
+        },
+        {
+          "image": "wt_21.png",
+          "x": 663,
+          "y": 196,
+          "w": 278,
+          "h": 258,
+          "frames": 8,
+          "param": "C Scan",
+          "visibleWhen": {
+            "param": "C Wave",
+            "choice": "Digital Glass"
+          }
+        },
+        {
+          "image": "wt_22.png",
+          "x": 663,
+          "y": 196,
+          "w": 278,
+          "h": 258,
+          "frames": 8,
+          "param": "C Scan",
+          "visibleWhen": {
+            "param": "C Wave",
+            "choice": "Vapor"
+          }
+        },
+        {
+          "image": "wt_23.png",
+          "x": 663,
+          "y": 196,
+          "w": 278,
+          "h": 258,
+          "frames": 8,
+          "param": "C Scan",
+          "visibleWhen": {
+            "param": "C Wave",
+            "choice": "Harmonic Fifth"
+          }
+        },
+        {
+          "image": "wt_24.png",
+          "x": 663,
+          "y": 196,
+          "w": 278,
+          "h": 258,
+          "frames": 8,
+          "param": "C Scan",
+          "visibleWhen": {
+            "param": "C Wave",
+            "choice": "Octave Split"
+          }
+        },
+        {
+          "image": "wt_25.png",
+          "x": 663,
+          "y": 196,
+          "w": 278,
+          "h": 258,
+          "frames": 8,
+          "param": "C Scan",
+          "visibleWhen": {
+            "param": "C Wave",
+            "choice": "Brass Stack"
+          }
+        },
+        {
+          "image": "wt_26.png",
+          "x": 663,
+          "y": 196,
+          "w": 278,
+          "h": 258,
+          "frames": 8,
+          "param": "C Scan",
+          "visibleWhen": {
+            "param": "C Wave",
+            "choice": "Reese"
+          }
+        },
+        {
+          "image": "wt_27.png",
+          "x": 663,
+          "y": 196,
+          "w": 278,
+          "h": 258,
+          "frames": 8,
+          "param": "C Scan",
+          "visibleWhen": {
+            "param": "C Wave",
+            "choice": "Rubber Bass"
+          }
+        },
+        {
+          "image": "wt_28.png",
+          "x": 663,
+          "y": 196,
+          "w": 278,
+          "h": 258,
+          "frames": 8,
+          "param": "C Scan",
+          "visibleWhen": {
+            "param": "C Wave",
+            "choice": "808 Core"
+          }
+        },
+        {
+          "image": "wt_29.png",
+          "x": 663,
+          "y": 196,
+          "w": 278,
+          "h": 258,
+          "frames": 8,
+          "param": "C Scan",
+          "visibleWhen": {
+            "param": "C Wave",
+            "choice": "Broken Pulse"
+          }
+        },
+        {
+          "image": "wt_30.png",
+          "x": 663,
+          "y": 196,
+          "w": 278,
+          "h": 258,
+          "frames": 8,
+          "param": "C Scan",
+          "visibleWhen": {
+            "param": "C Wave",
+            "choice": "Icy Chime"
+          }
+        },
+        {
+          "image": "wt_31.png",
+          "x": 663,
+          "y": 196,
+          "w": 278,
+          "h": 258,
+          "frames": 8,
+          "param": "C Scan",
+          "visibleWhen": {
+            "param": "C Wave",
+            "choice": "Crystal Sweep"
+          }
+        },
+        {
+          "image": "peak_strip.png",
+          "x": 1118,
+          "y": 4,
+          "w": 142,
+          "h": 13,
+          "param": "Peak L",
+          "frames": 32
+        },
+        {
+          "image": "peak_strip.png",
+          "x": 1118,
+          "y": 19,
+          "w": 142,
+          "h": 13,
+          "param": "Peak R",
+          "frames": 32
+        }
+      ]
+    },
+    {
+      "name": "OSC A",
+      "background": "page_osca.png",
+      "controls": [
+        {
+          "param": "A Wave",
+          "widget": "knob",
+          "overlay": "menu"
+        },
+        {
+          "param": "A Octave",
+          "widget": "knob"
+        },
+        "empty",
+        "empty",
+        {
+          "param": "A Position",
+          "widget": "knob"
+        },
+        {
+          "param": "A Semi",
+          "widget": "knob"
+        },
+        "empty",
+        "empty",
+        {
+          "param": "A Level",
+          "widget": "fader"
+        },
+        {
+          "param": "A Unison",
+          "widget": "knob"
+        },
+        "empty",
+        "empty",
+        {
+          "param": "A Pan",
+          "widget": "knob"
+        },
+        {
+          "param": "A Detune",
+          "widget": "knob"
+        },
+        {
+          "param": "A Warp Mode",
+          "widget": "knob",
+          "overlay": "menu"
+        },
+        {
+          "param": "A Warp",
+          "widget": "knob"
+        }
+      ],
+      "art": [
+        {
+          "image": "wt_00.png",
+          "x": 663,
+          "y": 45,
+          "w": 598,
+          "h": 408,
+          "frames": 8,
+          "param": "A Scan",
+          "visibleWhen": {
+            "param": "A Wave",
+            "choice": "Pure Motion"
+          }
+        },
+        {
+          "image": "wt_01.png",
+          "x": 663,
+          "y": 45,
+          "w": 598,
+          "h": 408,
+          "frames": 8,
+          "param": "A Scan",
+          "visibleWhen": {
+            "param": "A Wave",
+            "choice": "Warm Saw"
+          }
+        },
+        {
+          "image": "wt_02.png",
+          "x": 663,
+          "y": 45,
+          "w": 598,
+          "h": 408,
+          "frames": 8,
+          "param": "A Scan",
+          "visibleWhen": {
+            "param": "A Wave",
+            "choice": "Pulse Shift"
+          }
+        },
+        {
+          "image": "wt_03.png",
+          "x": 663,
+          "y": 45,
+          "w": 598,
+          "h": 408,
+          "frames": 8,
+          "param": "A Scan",
+          "visibleWhen": {
+            "param": "A Wave",
+            "choice": "Glass Reed"
+          }
+        },
+        {
+          "image": "wt_04.png",
+          "x": 663,
+          "y": 45,
+          "w": 598,
+          "h": 408,
+          "frames": 8,
+          "param": "A Scan",
+          "visibleWhen": {
+            "param": "A Wave",
+            "choice": "Hollow Tri"
+          }
+        },
+        {
+          "image": "wt_05.png",
+          "x": 663,
+          "y": 45,
+          "w": 598,
+          "h": 408,
+          "frames": 8,
+          "param": "A Scan",
+          "visibleWhen": {
+            "param": "A Wave",
+            "choice": "Velvet FM"
+          }
+        },
+        {
+          "image": "wt_06.png",
+          "x": 663,
+          "y": 45,
+          "w": 598,
+          "h": 408,
+          "frames": 8,
+          "param": "A Scan",
+          "visibleWhen": {
+            "param": "A Wave",
+            "choice": "Metal Bell"
+          }
+        },
+        {
+          "image": "wt_07.png",
+          "x": 663,
+          "y": 45,
+          "w": 598,
+          "h": 408,
+          "frames": 8,
+          "param": "A Scan",
+          "visibleWhen": {
+            "param": "A Wave",
+            "choice": "Bright Brass"
+          }
+        },
+        {
+          "image": "wt_08.png",
+          "x": 663,
+          "y": 45,
+          "w": 598,
+          "h": 408,
+          "frames": 8,
+          "param": "A Scan",
+          "visibleWhen": {
+            "param": "A Wave",
+            "choice": "Air Keys"
+          }
+        },
+        {
+          "image": "wt_09.png",
+          "x": 663,
+          "y": 45,
+          "w": 598,
+          "h": 408,
+          "frames": 8,
+          "param": "A Scan",
+          "visibleWhen": {
+            "param": "A Wave",
+            "choice": "Hammer EP"
+          }
+        },
+        {
+          "image": "wt_10.png",
+          "x": 663,
+          "y": 45,
+          "w": 598,
+          "h": 408,
+          "frames": 8,
+          "param": "A Scan",
+          "visibleWhen": {
+            "param": "A Wave",
+            "choice": "Marimba"
+          }
+        },
+        {
+          "image": "wt_11.png",
+          "x": 663,
+          "y": 45,
+          "w": 598,
+          "h": 408,
+          "frames": 8,
+          "param": "A Scan",
+          "visibleWhen": {
+            "param": "A Wave",
+            "choice": "Soft Organ"
+          }
+        },
+        {
+          "image": "wt_12.png",
+          "x": 663,
+          "y": 45,
+          "w": 598,
+          "h": 408,
+          "frames": 8,
+          "param": "A Scan",
+          "visibleWhen": {
+            "param": "A Wave",
+            "choice": "String Bow"
+          }
+        },
+        {
+          "image": "wt_13.png",
+          "x": 663,
+          "y": 45,
+          "w": 598,
+          "h": 408,
+          "frames": 8,
+          "param": "A Scan",
+          "visibleWhen": {
+            "param": "A Wave",
+            "choice": "Choir Aah"
+          }
+        },
+        {
+          "image": "wt_14.png",
+          "x": 663,
+          "y": 45,
+          "w": 598,
+          "h": 408,
+          "frames": 8,
+          "param": "A Scan",
+          "visibleWhen": {
+            "param": "A Wave",
+            "choice": "Formant Vowel"
+          }
+        },
+        {
+          "image": "wt_15.png",
+          "x": 663,
+          "y": 45,
+          "w": 598,
+          "h": 408,
+          "frames": 8,
+          "param": "A Scan",
+          "visibleWhen": {
+            "param": "A Wave",
+            "choice": "Flute Air"
+          }
+        },
+        {
+          "image": "wt_16.png",
+          "x": 663,
+          "y": 45,
+          "w": 598,
+          "h": 408,
+          "frames": 8,
+          "param": "A Scan",
+          "visibleWhen": {
+            "param": "A Wave",
+            "choice": "Harp Wire"
+          }
+        },
+        {
+          "image": "wt_17.png",
+          "x": 663,
+          "y": 45,
+          "w": 598,
+          "h": 408,
+          "frames": 8,
+          "param": "A Scan",
+          "visibleWhen": {
+            "param": "A Wave",
+            "choice": "Resonant Pluck"
+          }
+        },
+        {
+          "image": "wt_18.png",
+          "x": 663,
+          "y": 45,
+          "w": 598,
+          "h": 408,
+          "frames": 8,
+          "param": "A Scan",
+          "visibleWhen": {
+            "param": "A Wave",
+            "choice": "Dark Grit"
+          }
+        },
+        {
+          "image": "wt_19.png",
+          "x": 663,
+          "y": 45,
+          "w": 598,
+          "h": 408,
+          "frames": 8,
+          "param": "A Scan",
+          "visibleWhen": {
+            "param": "A Wave",
+            "choice": "Acid Fold"
+          }
+        },
+        {
+          "image": "wt_20.png",
+          "x": 663,
+          "y": 45,
+          "w": 598,
+          "h": 408,
+          "frames": 8,
+          "param": "A Scan",
+          "visibleWhen": {
+            "param": "A Wave",
+            "choice": "Silk Pad"
+          }
+        },
+        {
+          "image": "wt_21.png",
+          "x": 663,
+          "y": 45,
+          "w": 598,
+          "h": 408,
+          "frames": 8,
+          "param": "A Scan",
+          "visibleWhen": {
+            "param": "A Wave",
+            "choice": "Digital Glass"
+          }
+        },
+        {
+          "image": "wt_22.png",
+          "x": 663,
+          "y": 45,
+          "w": 598,
+          "h": 408,
+          "frames": 8,
+          "param": "A Scan",
+          "visibleWhen": {
+            "param": "A Wave",
+            "choice": "Vapor"
+          }
+        },
+        {
+          "image": "wt_23.png",
+          "x": 663,
+          "y": 45,
+          "w": 598,
+          "h": 408,
+          "frames": 8,
+          "param": "A Scan",
+          "visibleWhen": {
+            "param": "A Wave",
+            "choice": "Harmonic Fifth"
+          }
+        },
+        {
+          "image": "wt_24.png",
+          "x": 663,
+          "y": 45,
+          "w": 598,
+          "h": 408,
+          "frames": 8,
+          "param": "A Scan",
+          "visibleWhen": {
+            "param": "A Wave",
+            "choice": "Octave Split"
+          }
+        },
+        {
+          "image": "wt_25.png",
+          "x": 663,
+          "y": 45,
+          "w": 598,
+          "h": 408,
+          "frames": 8,
+          "param": "A Scan",
+          "visibleWhen": {
+            "param": "A Wave",
+            "choice": "Brass Stack"
+          }
+        },
+        {
+          "image": "wt_26.png",
+          "x": 663,
+          "y": 45,
+          "w": 598,
+          "h": 408,
+          "frames": 8,
+          "param": "A Scan",
+          "visibleWhen": {
+            "param": "A Wave",
+            "choice": "Reese"
+          }
+        },
+        {
+          "image": "wt_27.png",
+          "x": 663,
+          "y": 45,
+          "w": 598,
+          "h": 408,
+          "frames": 8,
+          "param": "A Scan",
+          "visibleWhen": {
+            "param": "A Wave",
+            "choice": "Rubber Bass"
+          }
+        },
+        {
+          "image": "wt_28.png",
+          "x": 663,
+          "y": 45,
+          "w": 598,
+          "h": 408,
+          "frames": 8,
+          "param": "A Scan",
+          "visibleWhen": {
+            "param": "A Wave",
+            "choice": "808 Core"
+          }
+        },
+        {
+          "image": "wt_29.png",
+          "x": 663,
+          "y": 45,
+          "w": 598,
+          "h": 408,
+          "frames": 8,
+          "param": "A Scan",
+          "visibleWhen": {
+            "param": "A Wave",
+            "choice": "Broken Pulse"
+          }
+        },
+        {
+          "image": "wt_30.png",
+          "x": 663,
+          "y": 45,
+          "w": 598,
+          "h": 408,
+          "frames": 8,
+          "param": "A Scan",
+          "visibleWhen": {
+            "param": "A Wave",
+            "choice": "Icy Chime"
+          }
+        },
+        {
+          "image": "wt_31.png",
+          "x": 663,
+          "y": 45,
+          "w": 598,
+          "h": 408,
+          "frames": 8,
+          "param": "A Scan",
+          "visibleWhen": {
+            "param": "A Wave",
+            "choice": "Crystal Sweep"
+          }
+        }
+      ]
+    },
+    {
+      "name": "OSC B",
+      "background": "page_oscb.png",
+      "controls": [
+        {
+          "param": "B Wave",
+          "widget": "knob",
+          "overlay": "menu"
+        },
+        {
+          "param": "B Octave",
+          "widget": "knob"
+        },
+        "empty",
+        "empty",
+        {
+          "param": "B Position",
+          "widget": "knob"
+        },
+        {
+          "param": "B Semi",
+          "widget": "knob"
+        },
+        "empty",
+        "empty",
+        {
+          "param": "B Level",
+          "widget": "fader"
+        },
+        {
+          "param": "B Unison",
+          "widget": "knob"
+        },
+        "empty",
+        "empty",
+        {
+          "param": "B Pan",
+          "widget": "knob"
+        },
+        {
+          "param": "B Detune",
+          "widget": "knob"
+        },
+        {
+          "param": "B Warp Mode",
+          "widget": "knob",
+          "overlay": "menu"
+        },
+        {
+          "param": "B Warp",
+          "widget": "knob"
+        }
+      ],
+      "art": [
+        {
+          "image": "wt_00.png",
+          "x": 663,
+          "y": 45,
+          "w": 598,
+          "h": 408,
+          "frames": 8,
+          "param": "B Scan",
+          "visibleWhen": {
+            "param": "B Wave",
+            "choice": "Pure Motion"
+          }
+        },
+        {
+          "image": "wt_01.png",
+          "x": 663,
+          "y": 45,
+          "w": 598,
+          "h": 408,
+          "frames": 8,
+          "param": "B Scan",
+          "visibleWhen": {
+            "param": "B Wave",
+            "choice": "Warm Saw"
+          }
+        },
+        {
+          "image": "wt_02.png",
+          "x": 663,
+          "y": 45,
+          "w": 598,
+          "h": 408,
+          "frames": 8,
+          "param": "B Scan",
+          "visibleWhen": {
+            "param": "B Wave",
+            "choice": "Pulse Shift"
+          }
+        },
+        {
+          "image": "wt_03.png",
+          "x": 663,
+          "y": 45,
+          "w": 598,
+          "h": 408,
+          "frames": 8,
+          "param": "B Scan",
+          "visibleWhen": {
+            "param": "B Wave",
+            "choice": "Glass Reed"
+          }
+        },
+        {
+          "image": "wt_04.png",
+          "x": 663,
+          "y": 45,
+          "w": 598,
+          "h": 408,
+          "frames": 8,
+          "param": "B Scan",
+          "visibleWhen": {
+            "param": "B Wave",
+            "choice": "Hollow Tri"
+          }
+        },
+        {
+          "image": "wt_05.png",
+          "x": 663,
+          "y": 45,
+          "w": 598,
+          "h": 408,
+          "frames": 8,
+          "param": "B Scan",
+          "visibleWhen": {
+            "param": "B Wave",
+            "choice": "Velvet FM"
+          }
+        },
+        {
+          "image": "wt_06.png",
+          "x": 663,
+          "y": 45,
+          "w": 598,
+          "h": 408,
+          "frames": 8,
+          "param": "B Scan",
+          "visibleWhen": {
+            "param": "B Wave",
+            "choice": "Metal Bell"
+          }
+        },
+        {
+          "image": "wt_07.png",
+          "x": 663,
+          "y": 45,
+          "w": 598,
+          "h": 408,
+          "frames": 8,
+          "param": "B Scan",
+          "visibleWhen": {
+            "param": "B Wave",
+            "choice": "Bright Brass"
+          }
+        },
+        {
+          "image": "wt_08.png",
+          "x": 663,
+          "y": 45,
+          "w": 598,
+          "h": 408,
+          "frames": 8,
+          "param": "B Scan",
+          "visibleWhen": {
+            "param": "B Wave",
+            "choice": "Air Keys"
+          }
+        },
+        {
+          "image": "wt_09.png",
+          "x": 663,
+          "y": 45,
+          "w": 598,
+          "h": 408,
+          "frames": 8,
+          "param": "B Scan",
+          "visibleWhen": {
+            "param": "B Wave",
+            "choice": "Hammer EP"
+          }
+        },
+        {
+          "image": "wt_10.png",
+          "x": 663,
+          "y": 45,
+          "w": 598,
+          "h": 408,
+          "frames": 8,
+          "param": "B Scan",
+          "visibleWhen": {
+            "param": "B Wave",
+            "choice": "Marimba"
+          }
+        },
+        {
+          "image": "wt_11.png",
+          "x": 663,
+          "y": 45,
+          "w": 598,
+          "h": 408,
+          "frames": 8,
+          "param": "B Scan",
+          "visibleWhen": {
+            "param": "B Wave",
+            "choice": "Soft Organ"
+          }
+        },
+        {
+          "image": "wt_12.png",
+          "x": 663,
+          "y": 45,
+          "w": 598,
+          "h": 408,
+          "frames": 8,
+          "param": "B Scan",
+          "visibleWhen": {
+            "param": "B Wave",
+            "choice": "String Bow"
+          }
+        },
+        {
+          "image": "wt_13.png",
+          "x": 663,
+          "y": 45,
+          "w": 598,
+          "h": 408,
+          "frames": 8,
+          "param": "B Scan",
+          "visibleWhen": {
+            "param": "B Wave",
+            "choice": "Choir Aah"
+          }
+        },
+        {
+          "image": "wt_14.png",
+          "x": 663,
+          "y": 45,
+          "w": 598,
+          "h": 408,
+          "frames": 8,
+          "param": "B Scan",
+          "visibleWhen": {
+            "param": "B Wave",
+            "choice": "Formant Vowel"
+          }
+        },
+        {
+          "image": "wt_15.png",
+          "x": 663,
+          "y": 45,
+          "w": 598,
+          "h": 408,
+          "frames": 8,
+          "param": "B Scan",
+          "visibleWhen": {
+            "param": "B Wave",
+            "choice": "Flute Air"
+          }
+        },
+        {
+          "image": "wt_16.png",
+          "x": 663,
+          "y": 45,
+          "w": 598,
+          "h": 408,
+          "frames": 8,
+          "param": "B Scan",
+          "visibleWhen": {
+            "param": "B Wave",
+            "choice": "Harp Wire"
+          }
+        },
+        {
+          "image": "wt_17.png",
+          "x": 663,
+          "y": 45,
+          "w": 598,
+          "h": 408,
+          "frames": 8,
+          "param": "B Scan",
+          "visibleWhen": {
+            "param": "B Wave",
+            "choice": "Resonant Pluck"
+          }
+        },
+        {
+          "image": "wt_18.png",
+          "x": 663,
+          "y": 45,
+          "w": 598,
+          "h": 408,
+          "frames": 8,
+          "param": "B Scan",
+          "visibleWhen": {
+            "param": "B Wave",
+            "choice": "Dark Grit"
+          }
+        },
+        {
+          "image": "wt_19.png",
+          "x": 663,
+          "y": 45,
+          "w": 598,
+          "h": 408,
+          "frames": 8,
+          "param": "B Scan",
+          "visibleWhen": {
+            "param": "B Wave",
+            "choice": "Acid Fold"
+          }
+        },
+        {
+          "image": "wt_20.png",
+          "x": 663,
+          "y": 45,
+          "w": 598,
+          "h": 408,
+          "frames": 8,
+          "param": "B Scan",
+          "visibleWhen": {
+            "param": "B Wave",
+            "choice": "Silk Pad"
+          }
+        },
+        {
+          "image": "wt_21.png",
+          "x": 663,
+          "y": 45,
+          "w": 598,
+          "h": 408,
+          "frames": 8,
+          "param": "B Scan",
+          "visibleWhen": {
+            "param": "B Wave",
+            "choice": "Digital Glass"
+          }
+        },
+        {
+          "image": "wt_22.png",
+          "x": 663,
+          "y": 45,
+          "w": 598,
+          "h": 408,
+          "frames": 8,
+          "param": "B Scan",
+          "visibleWhen": {
+            "param": "B Wave",
+            "choice": "Vapor"
+          }
+        },
+        {
+          "image": "wt_23.png",
+          "x": 663,
+          "y": 45,
+          "w": 598,
+          "h": 408,
+          "frames": 8,
+          "param": "B Scan",
+          "visibleWhen": {
+            "param": "B Wave",
+            "choice": "Harmonic Fifth"
+          }
+        },
+        {
+          "image": "wt_24.png",
+          "x": 663,
+          "y": 45,
+          "w": 598,
+          "h": 408,
+          "frames": 8,
+          "param": "B Scan",
+          "visibleWhen": {
+            "param": "B Wave",
+            "choice": "Octave Split"
+          }
+        },
+        {
+          "image": "wt_25.png",
+          "x": 663,
+          "y": 45,
+          "w": 598,
+          "h": 408,
+          "frames": 8,
+          "param": "B Scan",
+          "visibleWhen": {
+            "param": "B Wave",
+            "choice": "Brass Stack"
+          }
+        },
+        {
+          "image": "wt_26.png",
+          "x": 663,
+          "y": 45,
+          "w": 598,
+          "h": 408,
+          "frames": 8,
+          "param": "B Scan",
+          "visibleWhen": {
+            "param": "B Wave",
+            "choice": "Reese"
+          }
+        },
+        {
+          "image": "wt_27.png",
+          "x": 663,
+          "y": 45,
+          "w": 598,
+          "h": 408,
+          "frames": 8,
+          "param": "B Scan",
+          "visibleWhen": {
+            "param": "B Wave",
+            "choice": "Rubber Bass"
+          }
+        },
+        {
+          "image": "wt_28.png",
+          "x": 663,
+          "y": 45,
+          "w": 598,
+          "h": 408,
+          "frames": 8,
+          "param": "B Scan",
+          "visibleWhen": {
+            "param": "B Wave",
+            "choice": "808 Core"
+          }
+        },
+        {
+          "image": "wt_29.png",
+          "x": 663,
+          "y": 45,
+          "w": 598,
+          "h": 408,
+          "frames": 8,
+          "param": "B Scan",
+          "visibleWhen": {
+            "param": "B Wave",
+            "choice": "Broken Pulse"
+          }
+        },
+        {
+          "image": "wt_30.png",
+          "x": 663,
+          "y": 45,
+          "w": 598,
+          "h": 408,
+          "frames": 8,
+          "param": "B Scan",
+          "visibleWhen": {
+            "param": "B Wave",
+            "choice": "Icy Chime"
+          }
+        },
+        {
+          "image": "wt_31.png",
+          "x": 663,
+          "y": 45,
+          "w": 598,
+          "h": 408,
+          "frames": 8,
+          "param": "B Scan",
+          "visibleWhen": {
+            "param": "B Wave",
+            "choice": "Crystal Sweep"
+          }
+        }
+      ]
+    },
+    {
+      "name": "OSC C",
+      "background": "page_oscc.png",
+      "controls": [
+        {
+          "param": "C Wave",
+          "widget": "knob",
+          "overlay": "menu"
+        },
+        {
+          "param": "C Octave",
+          "widget": "knob"
+        },
+        "empty",
+        "empty",
+        {
+          "param": "C Position",
+          "widget": "knob"
+        },
+        {
+          "param": "C Semi",
+          "widget": "knob"
+        },
+        "empty",
+        "empty",
+        {
+          "param": "C Level",
+          "widget": "fader"
+        },
+        {
+          "param": "C Unison",
+          "widget": "knob"
+        },
+        "empty",
+        "empty",
+        {
+          "param": "C Pan",
+          "widget": "knob"
+        },
+        {
+          "param": "C Detune",
+          "widget": "knob"
+        },
+        {
+          "param": "C Warp Mode",
+          "widget": "knob",
+          "overlay": "menu"
+        },
+        {
+          "param": "C Warp",
+          "widget": "knob"
+        }
+      ],
+      "art": [
+        {
+          "image": "wt_00.png",
+          "x": 663,
+          "y": 45,
+          "w": 598,
+          "h": 408,
+          "frames": 8,
+          "param": "C Scan",
+          "visibleWhen": {
+            "param": "C Wave",
+            "choice": "Pure Motion"
+          }
+        },
+        {
+          "image": "wt_01.png",
+          "x": 663,
+          "y": 45,
+          "w": 598,
+          "h": 408,
+          "frames": 8,
+          "param": "C Scan",
+          "visibleWhen": {
+            "param": "C Wave",
+            "choice": "Warm Saw"
+          }
+        },
+        {
+          "image": "wt_02.png",
+          "x": 663,
+          "y": 45,
+          "w": 598,
+          "h": 408,
+          "frames": 8,
+          "param": "C Scan",
+          "visibleWhen": {
+            "param": "C Wave",
+            "choice": "Pulse Shift"
+          }
+        },
+        {
+          "image": "wt_03.png",
+          "x": 663,
+          "y": 45,
+          "w": 598,
+          "h": 408,
+          "frames": 8,
+          "param": "C Scan",
+          "visibleWhen": {
+            "param": "C Wave",
+            "choice": "Glass Reed"
+          }
+        },
+        {
+          "image": "wt_04.png",
+          "x": 663,
+          "y": 45,
+          "w": 598,
+          "h": 408,
+          "frames": 8,
+          "param": "C Scan",
+          "visibleWhen": {
+            "param": "C Wave",
+            "choice": "Hollow Tri"
+          }
+        },
+        {
+          "image": "wt_05.png",
+          "x": 663,
+          "y": 45,
+          "w": 598,
+          "h": 408,
+          "frames": 8,
+          "param": "C Scan",
+          "visibleWhen": {
+            "param": "C Wave",
+            "choice": "Velvet FM"
+          }
+        },
+        {
+          "image": "wt_06.png",
+          "x": 663,
+          "y": 45,
+          "w": 598,
+          "h": 408,
+          "frames": 8,
+          "param": "C Scan",
+          "visibleWhen": {
+            "param": "C Wave",
+            "choice": "Metal Bell"
+          }
+        },
+        {
+          "image": "wt_07.png",
+          "x": 663,
+          "y": 45,
+          "w": 598,
+          "h": 408,
+          "frames": 8,
+          "param": "C Scan",
+          "visibleWhen": {
+            "param": "C Wave",
+            "choice": "Bright Brass"
+          }
+        },
+        {
+          "image": "wt_08.png",
+          "x": 663,
+          "y": 45,
+          "w": 598,
+          "h": 408,
+          "frames": 8,
+          "param": "C Scan",
+          "visibleWhen": {
+            "param": "C Wave",
+            "choice": "Air Keys"
+          }
+        },
+        {
+          "image": "wt_09.png",
+          "x": 663,
+          "y": 45,
+          "w": 598,
+          "h": 408,
+          "frames": 8,
+          "param": "C Scan",
+          "visibleWhen": {
+            "param": "C Wave",
+            "choice": "Hammer EP"
+          }
+        },
+        {
+          "image": "wt_10.png",
+          "x": 663,
+          "y": 45,
+          "w": 598,
+          "h": 408,
+          "frames": 8,
+          "param": "C Scan",
+          "visibleWhen": {
+            "param": "C Wave",
+            "choice": "Marimba"
+          }
+        },
+        {
+          "image": "wt_11.png",
+          "x": 663,
+          "y": 45,
+          "w": 598,
+          "h": 408,
+          "frames": 8,
+          "param": "C Scan",
+          "visibleWhen": {
+            "param": "C Wave",
+            "choice": "Soft Organ"
+          }
+        },
+        {
+          "image": "wt_12.png",
+          "x": 663,
+          "y": 45,
+          "w": 598,
+          "h": 408,
+          "frames": 8,
+          "param": "C Scan",
+          "visibleWhen": {
+            "param": "C Wave",
+            "choice": "String Bow"
+          }
+        },
+        {
+          "image": "wt_13.png",
+          "x": 663,
+          "y": 45,
+          "w": 598,
+          "h": 408,
+          "frames": 8,
+          "param": "C Scan",
+          "visibleWhen": {
+            "param": "C Wave",
+            "choice": "Choir Aah"
+          }
+        },
+        {
+          "image": "wt_14.png",
+          "x": 663,
+          "y": 45,
+          "w": 598,
+          "h": 408,
+          "frames": 8,
+          "param": "C Scan",
+          "visibleWhen": {
+            "param": "C Wave",
+            "choice": "Formant Vowel"
+          }
+        },
+        {
+          "image": "wt_15.png",
+          "x": 663,
+          "y": 45,
+          "w": 598,
+          "h": 408,
+          "frames": 8,
+          "param": "C Scan",
+          "visibleWhen": {
+            "param": "C Wave",
+            "choice": "Flute Air"
+          }
+        },
+        {
+          "image": "wt_16.png",
+          "x": 663,
+          "y": 45,
+          "w": 598,
+          "h": 408,
+          "frames": 8,
+          "param": "C Scan",
+          "visibleWhen": {
+            "param": "C Wave",
+            "choice": "Harp Wire"
+          }
+        },
+        {
+          "image": "wt_17.png",
+          "x": 663,
+          "y": 45,
+          "w": 598,
+          "h": 408,
+          "frames": 8,
+          "param": "C Scan",
+          "visibleWhen": {
+            "param": "C Wave",
+            "choice": "Resonant Pluck"
+          }
+        },
+        {
+          "image": "wt_18.png",
+          "x": 663,
+          "y": 45,
+          "w": 598,
+          "h": 408,
+          "frames": 8,
+          "param": "C Scan",
+          "visibleWhen": {
+            "param": "C Wave",
+            "choice": "Dark Grit"
+          }
+        },
+        {
+          "image": "wt_19.png",
+          "x": 663,
+          "y": 45,
+          "w": 598,
+          "h": 408,
+          "frames": 8,
+          "param": "C Scan",
+          "visibleWhen": {
+            "param": "C Wave",
+            "choice": "Acid Fold"
+          }
+        },
+        {
+          "image": "wt_20.png",
+          "x": 663,
+          "y": 45,
+          "w": 598,
+          "h": 408,
+          "frames": 8,
+          "param": "C Scan",
+          "visibleWhen": {
+            "param": "C Wave",
+            "choice": "Silk Pad"
+          }
+        },
+        {
+          "image": "wt_21.png",
+          "x": 663,
+          "y": 45,
+          "w": 598,
+          "h": 408,
+          "frames": 8,
+          "param": "C Scan",
+          "visibleWhen": {
+            "param": "C Wave",
+            "choice": "Digital Glass"
+          }
+        },
+        {
+          "image": "wt_22.png",
+          "x": 663,
+          "y": 45,
+          "w": 598,
+          "h": 408,
+          "frames": 8,
+          "param": "C Scan",
+          "visibleWhen": {
+            "param": "C Wave",
+            "choice": "Vapor"
+          }
+        },
+        {
+          "image": "wt_23.png",
+          "x": 663,
+          "y": 45,
+          "w": 598,
+          "h": 408,
+          "frames": 8,
+          "param": "C Scan",
+          "visibleWhen": {
+            "param": "C Wave",
+            "choice": "Harmonic Fifth"
+          }
+        },
+        {
+          "image": "wt_24.png",
+          "x": 663,
+          "y": 45,
+          "w": 598,
+          "h": 408,
+          "frames": 8,
+          "param": "C Scan",
+          "visibleWhen": {
+            "param": "C Wave",
+            "choice": "Octave Split"
+          }
+        },
+        {
+          "image": "wt_25.png",
+          "x": 663,
+          "y": 45,
+          "w": 598,
+          "h": 408,
+          "frames": 8,
+          "param": "C Scan",
+          "visibleWhen": {
+            "param": "C Wave",
+            "choice": "Brass Stack"
+          }
+        },
+        {
+          "image": "wt_26.png",
+          "x": 663,
+          "y": 45,
+          "w": 598,
+          "h": 408,
+          "frames": 8,
+          "param": "C Scan",
+          "visibleWhen": {
+            "param": "C Wave",
+            "choice": "Reese"
+          }
+        },
+        {
+          "image": "wt_27.png",
+          "x": 663,
+          "y": 45,
+          "w": 598,
+          "h": 408,
+          "frames": 8,
+          "param": "C Scan",
+          "visibleWhen": {
+            "param": "C Wave",
+            "choice": "Rubber Bass"
+          }
+        },
+        {
+          "image": "wt_28.png",
+          "x": 663,
+          "y": 45,
+          "w": 598,
+          "h": 408,
+          "frames": 8,
+          "param": "C Scan",
+          "visibleWhen": {
+            "param": "C Wave",
+            "choice": "808 Core"
+          }
+        },
+        {
+          "image": "wt_29.png",
+          "x": 663,
+          "y": 45,
+          "w": 598,
+          "h": 408,
+          "frames": 8,
+          "param": "C Scan",
+          "visibleWhen": {
+            "param": "C Wave",
+            "choice": "Broken Pulse"
+          }
+        },
+        {
+          "image": "wt_30.png",
+          "x": 663,
+          "y": 45,
+          "w": 598,
+          "h": 408,
+          "frames": 8,
+          "param": "C Scan",
+          "visibleWhen": {
+            "param": "C Wave",
+            "choice": "Icy Chime"
+          }
+        },
+        {
+          "image": "wt_31.png",
+          "x": 663,
+          "y": 45,
+          "w": 598,
+          "h": 408,
+          "frames": 8,
+          "param": "C Scan",
+          "visibleWhen": {
+            "param": "C Wave",
+            "choice": "Crystal Sweep"
+          }
+        }
+      ]
+    },
+    {
+      "name": "FILTER",
+      "background": "page_filter.png",
+      "controls": [
+        {
+          "param": "Cutoff",
+          "widget": "knob"
+        },
+        {
+          "param": "Filter 2 Cut",
+          "widget": "knob"
+        },
+        {
+          "param": "Filter Env",
+          "widget": "knob"
+        },
+        "empty",
+        {
+          "param": "Resonance",
+          "widget": "knob"
+        },
+        {
+          "param": "Filter 2 Res",
+          "widget": "knob"
+        },
+        {
+          "param": "Key Track",
+          "widget": "knob"
+        },
+        "empty",
+        {
+          "param": "Filter Type",
+          "widget": "knob",
+          "overlay": "menu"
+        },
+        {
+          "param": "Filter 2 Type",
+          "widget": "knob",
+          "overlay": "menu"
+        },
+        "empty",
+        "empty",
+        {
+          "param": "Filter Drive",
+          "widget": "knob"
+        },
+        {
+          "param": "Filter 2 Mix",
+          "widget": "fader"
+        },
+        "empty",
+        "empty"
+      ],
+      "art": [
+        {
+          "image": "filter_0.png",
+          "x": 663,
+          "y": 346,
+          "w": 598,
+          "h": 258,
+          "param": "Cutoff",
+          "frames": 12,
+          "visibleWhen": {
+            "param": "Filter Type",
+            "choice": "Low Pass"
+          }
+        },
+        {
+          "image": "filter_1.png",
+          "x": 663,
+          "y": 346,
+          "w": 598,
+          "h": 258,
+          "param": "Cutoff",
+          "frames": 12,
+          "visibleWhen": {
+            "param": "Filter Type",
+            "choice": "High Pass"
+          }
+        },
+        {
+          "image": "filter_2.png",
+          "x": 663,
+          "y": 346,
+          "w": 598,
+          "h": 258,
+          "param": "Cutoff",
+          "frames": 12,
+          "visibleWhen": {
+            "param": "Filter Type",
+            "choice": "Band Pass"
+          }
+        },
+        {
+          "image": "filter_3.png",
+          "x": 663,
+          "y": 346,
+          "w": 598,
+          "h": 258,
+          "param": "Cutoff",
+          "frames": 12,
+          "visibleWhen": {
+            "param": "Filter Type",
+            "choice": "Notch"
+          }
+        },
+        {
+          "image": "filter_4.png",
+          "x": 663,
+          "y": 346,
+          "w": 598,
+          "h": 258,
+          "param": "Cutoff",
+          "frames": 12,
+          "visibleWhen": {
+            "param": "Filter Type",
+            "choice": "Bypass"
+          }
+        }
+      ]
+    },
+    {
+      "name": "ENV",
+      "background": "page_env.png",
+      "controls": [
+        {
+          "param": "Amp Attack",
+          "widget": "fader"
+        },
+        {
+          "param": "Env Attack",
+          "widget": "fader"
+        },
+        {
+          "param": "Pitch Drop",
+          "widget": "knob"
+        },
+        "empty",
+        {
+          "param": "Amp Decay",
+          "widget": "fader"
+        },
+        {
+          "param": "Env Decay",
+          "widget": "fader"
+        },
+        {
+          "param": "Drop Time",
+          "widget": "knob"
+        },
+        "empty",
+        {
+          "param": "Amp Sustain",
+          "widget": "fader"
+        },
+        {
+          "param": "Env Sustain",
+          "widget": "fader"
+        },
+        "empty",
+        "empty",
+        {
+          "param": "Amp Release",
+          "widget": "fader"
+        },
+        {
+          "param": "Env Release",
+          "widget": "fader"
+        },
+        "empty",
+        "empty"
+      ],
+      "art": [
+        {
+          "image": "amp.png",
+          "x": 663,
+          "y": 346,
+          "w": 598,
+          "h": 258,
+          "param": "Amp Attack",
+          "frames": 8
+        }
+      ]
+    },
+    {
+      "name": "MOD",
+      "background": "page_mod.png",
+      "controls": [
+        {
+          "param": "LFO 1 Rate",
+          "widget": "knob"
+        },
+        {
+          "param": "LFO 2 Rate",
+          "widget": "knob"
+        },
+        {
+          "param": "Tempo Sync",
+          "widget": "switch"
+        },
+        "empty",
+        {
+          "param": "LFO 1 Shape",
+          "widget": "knob",
+          "overlay": "menu"
+        },
+        {
+          "param": "LFO 2 Shape",
+          "widget": "knob",
+          "overlay": "menu"
+        },
+        "empty",
+        "empty",
+        {
+          "param": "LFO 1 Depth",
+          "widget": "knob"
+        },
+        {
+          "param": "LFO 2 Depth",
+          "widget": "knob"
+        },
+        "empty",
+        "empty",
+        {
+          "param": "LFO 1 Target",
+          "widget": "knob",
+          "overlay": "menu"
+        },
+        {
+          "param": "LFO 2 Target",
+          "widget": "knob",
+          "overlay": "menu"
+        },
+        "empty",
+        "empty"
+      ],
+      "art": [
+        {
+          "image": "lfo.png",
+          "x": 663,
+          "y": 196,
+          "w": 278,
+          "h": 258,
+          "param": "LFO 1 Shape",
+          "frames": 5
+        },
+        {
+          "image": "lfo.png",
+          "x": 983,
+          "y": 196,
+          "w": 278,
+          "h": 258,
+          "param": "LFO 2 Shape",
+          "frames": 5
+        }
+      ]
+    },
+    {
+      "name": "FX/PLAY",
+      "background": "page_fx.png",
+      "controls": [
+        {
+          "param": "Chorus",
+          "widget": "knob"
+        },
+        {
+          "param": "Reverb",
+          "widget": "knob"
+        },
+        {
+          "param": "Space",
+          "widget": "knob"
+        },
+        {
+          "param": "Voices",
+          "widget": "knob"
+        },
+        {
+          "param": "Echo Mix",
+          "widget": "fader"
+        },
+        {
+          "param": "Stereo Width",
+          "widget": "knob"
+        },
+        {
+          "param": "Punch",
+          "widget": "knob"
+        },
+        {
+          "param": "Glide",
+          "widget": "knob"
+        },
+        {
+          "param": "Echo Time",
+          "widget": "knob"
+        },
+        {
+          "param": "Distortion",
+          "widget": "knob"
+        },
+        {
+          "param": "Sub Level",
+          "widget": "fader"
+        },
+        {
+          "param": "Bend Range",
+          "widget": "knob"
+        },
+        {
+          "param": "Feedback",
+          "widget": "knob"
+        },
+        {
+          "param": "Compression",
+          "widget": "knob"
+        },
+        {
+          "param": "Noise",
+          "widget": "fader"
+        },
+        {
+          "param": "Master",
+          "widget": "fader"
+        }
+      ]
+    }
+  ]
+}

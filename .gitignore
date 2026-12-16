@@ -1,0 +1,9 @@
+sdk/
+plugins/*/build/
+plugins/*/dist/
+wave_export
+tmp/
+zigpk/
+zig-cache/
+zig-global/
+__pycache__/

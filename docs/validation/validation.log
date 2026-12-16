@@ -1,0 +1,81 @@
+Validating /workspace/scratch/4474df9a9f40/AjavWT2/plugins/AjavWT2/build/Ajav - VST - AjavWT2
+OK     plugin.json: AjavWT2 by Ajav (instrument, uid AWT2)
+OK     folder name "Ajav - VST - AjavWT2"
+OK     file32: ajavwt2-arm32.so is a 32-bit ARM shared object
+OK     file32: needed libraries: libm.so.6, libc.so.6, ld-linux-armhf.so.3, libdl.so.2
+OK     file32: max GLIBC requirement 2.27
+OK     file32: exports VSTPluginMain
+OK     file64: ajavwt2-arm64.so is a 64-bit AArch64 shared object
+OK     file64: needed libraries: libm.so.6, libc.so.6, libpthread.so.0, libdl.so.2
+OK     file64: max GLIBC requirement 2.27
+OK     file64: exports VSTPluginMain
+OK     uid matches the binary (AWT2)
+OK     name matches the binary (AjavWT2)
+OK     manufacturer matches the binary (Ajav)
+OK     kind matches the binary (instrument)
+OK     numInputs matches the binary (0)
+OK     numOutputs matches the binary (2)
+OK     TUI.json: Q-Link group rectangles enclose their controls evenly
+OK     TUI.json: 10 text styles complete (font name, style, height)
+OK     TUI.json: pictures take 105 MB decoded in all (42 files)
+OK     TUI.json: all parameter handles are within 0..81
+OK     TUI.json: image amp.png present
+OK     TUI.json: image fader_h_uni.png present
+OK     TUI.json: image filter_0.png present
+OK     TUI.json: image filter_1.png present
+OK     TUI.json: image filter_2.png present
+OK     TUI.json: image filter_3.png present
+OK     TUI.json: image filter_4.png present
+OK     TUI.json: image lfo.png present
+OK     TUI.json: image page_env.png present
+OK     TUI.json: image page_filter.png present
+OK     TUI.json: image page_fx.png present
+OK     TUI.json: image page_main.png present
+OK     TUI.json: image page_mod.png present
+OK     TUI.json: image page_osca.png present
+OK     TUI.json: image page_oscb.png present
+OK     TUI.json: image page_oscc.png present
+OK     TUI.json: image peak_strip.png present
+OK     TUI.json: image precision_dial.png present
+OK     TUI.json: image toggle_off.png present
+OK     TUI.json: image toggle_on.png present
+OK     TUI.json: image wt_00.png present
+OK     TUI.json: image wt_01.png present
+OK     TUI.json: image wt_02.png present
+OK     TUI.json: image wt_03.png present
+OK     TUI.json: image wt_04.png present
+OK     TUI.json: image wt_05.png present
+OK     TUI.json: image wt_06.png present
+OK     TUI.json: image wt_07.png present
+OK     TUI.json: image wt_08.png present
+OK     TUI.json: image wt_09.png present
+OK     TUI.json: image wt_10.png present
+OK     TUI.json: image wt_11.png present
+OK     TUI.json: image wt_12.png present
+OK     TUI.json: image wt_13.png present
+OK     TUI.json: image wt_14.png present
+OK     TUI.json: image wt_15.png present
+OK     TUI.json: image wt_16.png present
+OK     TUI.json: image wt_17.png present
+OK     TUI.json: image wt_18.png present
+OK     TUI.json: image wt_19.png present
+OK     TUI.json: image wt_20.png present
+OK     TUI.json: image wt_21.png present
+OK     TUI.json: image wt_22.png present
+OK     TUI.json: image wt_23.png present
+OK     TUI.json: image wt_24.png present
+OK     TUI.json: image wt_25.png present
+OK     TUI.json: image wt_26.png present
+OK     TUI.json: image wt_27.png present
+OK     TUI.json: image wt_28.png present
+OK     TUI.json: image wt_29.png present
+OK     TUI.json: image wt_30.png present
+OK     TUI.json: image wt_31.png present
+OK     TUI.json: 8 tabs
+OK     Q-Links.json: 8 tab maps, all values in range
+OK     no GUI layouts: the MPC desktop software shows TUI.json scaled to 0.57 in the plugin window and Program Edit (docs/desktop-gui.md)
+OK     browser_images/soundsmode.png: 270x110 Sounds mode tile
+OK     browser_images/trackedit.png: 64x64 Track Edit icon
+OK     version.xml uiversion 0.1.0.0
+OK     1280 preset files for "AjavWT2" are consistent
+0 errors, 0 warnings
