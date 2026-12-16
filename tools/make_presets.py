@@ -99,5 +99,6 @@ for category,name,w1,w2,pos,cut,atk,dec,sus,rel,b,semi,octave,poly,sub,drive in 
 assert len(pv)==1280
 assert len({json.dumps(p["values"],sort_keys=True) for p in pv})==1280
 path=ROOT/"presets"/"presets.json"
+path.parent.mkdir(parents=True,exist_ok=True)
 path.write_text(json.dumps({"presets":pv},separators=(",",":"))+"\n")
 print("Wrote",len(pv),"unique parameter sets;",path.stat().st_size,"bytes")

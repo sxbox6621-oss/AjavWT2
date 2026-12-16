@@ -8,7 +8,7 @@ AjavWT2 is a touchscreen-first instrument focused on modern hip-hop, Southern tr
 
 ## Download v1.0.0 — development build
 
-- Build the installation archive from the pinned SDK using [the reproducible build instructions](docs/ENGINEERING.md), or obtain it from the [GitHub Actions build artifacts](../../actions) if available. The locally compiled ZIP and 13 rendered audio examples have been delivered separately to the project owner.
+- Build the installation archive from the pinned SDK using [the reproducible build instructions](docs/ENGINEERING.md), or obtain it from the [GitHub Actions build artifacts](https://github.com/sxbox6621-oss/AjavWT2/actions) if available. The locally compiled ZIP and 13 rendered audio examples have been delivered separately to the project owner.
 - [SHA-256 checksums of the locally delivered ZIPs](dist/SHA256SUMS).
 - [Engineering and build instructions](docs/ENGINEERING.md) · [Validation reports](docs/validation/) · [All touchscreen previews](docs/screenshots/)
 
@@ -89,7 +89,7 @@ The visual plots are parameter-driven filmstrips, not live waveform or spectrum 
 ## Source layout
 
 - `plugins/AjavWT2/src/`: oscillator, filter, voice, effects and VST2 implementation
-- `tools/make_presets.py`: original recipes and deterministic factory library generator
+- `plugins/AjavWT2/presets/presets.json` and `tools/make_presets.py`: original preset values and deterministic generator
 - `plugins/AjavWT2/ui.json`, `tools/make_ui.py`: original skin layout and artwork generator
 - `tools/`: asset and bank generators, function-key mapping
 - `tests/`: preset, rendering and telemetry audits
